@@ -1,0 +1,1 @@
+This wiki will serve as a testing guide for implementing and testing a Content-Security Policy
